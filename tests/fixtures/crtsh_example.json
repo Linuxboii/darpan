@@ -1,0 +1,79 @@
+[
+  {
+    "issuer_ca_id": 183267,
+    "issuer_name": "C=US, O=Let's Encrypt, CN=R3",
+    "common_name": "www.example.com",
+    "name_value": "example.com\nwww.example.com",
+    "id": 9001001,
+    "entry_timestamp": "2025-03-01T10:12:44.123",
+    "not_before": "2025-03-01T09:12:44",
+    "not_after": "2025-05-30T09:12:43",
+    "serial_number": "03aa"
+  },
+  {
+    "issuer_ca_id": 183267,
+    "issuer_name": "C=US, O=Let's Encrypt, CN=R3",
+    "common_name": "www.example.com",
+    "name_value": "WWW.Example.COM.\nexample.com",
+    "id": 9001002,
+    "entry_timestamp": "2026-09-01T10:12:44.123",
+    "not_before": "2026-09-01T09:12:44",
+    "not_after": "2026-11-30T09:12:43",
+    "serial_number": "03ab"
+  },
+  {
+    "issuer_ca_id": 16418,
+    "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1",
+    "common_name": "*.api.example.com",
+    "name_value": "*.api.example.com\napi.example.com",
+    "id": 9001003,
+    "entry_timestamp": "2026-01-10T00:00:00",
+    "not_before": "2026-01-10T00:00:00",
+    "not_after": "2027-01-10T23:59:59",
+    "serial_number": "0bcd"
+  },
+  {
+    "issuer_ca_id": 16418,
+    "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1",
+    "common_name": "*.cdn.example.com",
+    "name_value": "*.cdn.example.com",
+    "id": 9001004,
+    "entry_timestamp": "2026-02-10T00:00:00",
+    "not_before": "2026-02-10T00:00:00",
+    "not_after": "2027-02-10T23:59:59",
+    "serial_number": "0bce"
+  },
+  {
+    "issuer_ca_id": 1,
+    "issuer_name": "C=US, O=Example Corp, CN=Example Internal CA",
+    "common_name": "admin@example.com",
+    "name_value": "admin@example.com\nmail.example.com",
+    "id": 9001005,
+    "entry_timestamp": "2019-06-01T00:00:00",
+    "not_before": "2019-06-01T00:00:00",
+    "not_after": "2020-06-01T00:00:00",
+    "serial_number": "01"
+  },
+  {
+    "issuer_ca_id": 183267,
+    "issuer_name": "C=US, O=Let's Encrypt, CN=R11",
+    "common_name": "notexample.com",
+    "name_value": "notexample.com\nexample.com.evil.net\nfoo*.example.com\nbad_label-.example.com",
+    "id": 9001006,
+    "entry_timestamp": "2026-03-01T00:00:00",
+    "not_before": "2026-03-01T00:00:00",
+    "not_after": "2026-05-30T00:00:00",
+    "serial_number": "04"
+  },
+  {
+    "issuer_ca_id": 183267,
+    "issuer_name": "C=US, O=Let's Encrypt, CN=R11",
+    "common_name": "dev.staging.example.com",
+    "name_value": "dev.staging.example.com\nbücher.example.com",
+    "id": 9001007,
+    "entry_timestamp": "2026-10-01T00:00:00",
+    "not_before": "2026-10-01T00:00:00",
+    "not_after": "2026-12-30T00:00:00",
+    "serial_number": "05"
+  }
+]
